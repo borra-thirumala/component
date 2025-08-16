@@ -1,13 +1,20 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import App from './App';
+import Parent from './component/parent';
 import reportWebVitals from './reportWebVitals';
+
+import Comp1 from './city/comp1';
+import Prop1 from './array/prop1';
+
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+   <Parent/>
+  
+   <Comp1/>
+   <Prop1/>
   </React.StrictMode>
 );
 
